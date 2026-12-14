@@ -9,3 +9,4 @@ set clipboard=unnamed
 set scrolloff=10
 set splitright
 set splitbelow
+set termwinsize=5x0
