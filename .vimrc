@@ -6,7 +6,7 @@ set tabstop=2
 set shiftwidth=2
 set backspace=indent,eol,start
 set clipboard=unnamed
-set scrolloff=10
+set scrolloff=7
 set splitright
 set splitbelow
-set termwinsize=5x0
+set termwinsize=12x0

@@ -1,2 +1,0 @@
-# vimrc
-default vim configuration
